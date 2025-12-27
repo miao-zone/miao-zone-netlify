@@ -1,0 +1,41 @@
+Favicon 图标生成指南
+===================
+
+由于当前环境中没有图像处理工具，我为你提供了以下解决方案：
+
+方案一：使用在线工具
+-------------------
+1. 访问 https://www.favicon-generator.org/
+2. 上传 HOMEWORK.LOGO.png 文件
+3. 下载生成的图标包
+4. 将下载的文件解压到项目根目录
+
+方案二：使用原始图片
+------------------
+我已经复制了原始图片作为基础，你可以：
+
+1. 复制 HOMEWORK.LOGO.png 并重命名为以下文件名：
+   - favicon.ico
+   - favicon-16x16.png
+   - favicon-32x32.png
+   - apple-touch-icon.png
+   - android-chrome-192x192.png
+   - android-chrome-512x512.png
+
+2. 然后使用在线图像处理工具调整大小：
+   - https://imageresizer.net/
+   - https://www.photoresizer.com/
+
+方案三：手动调整尺寸
+------------------
+使用任何图像编辑软件（Photoshop、GIMP、Paint.NET等）：
+1. 打开 HOMEWORK.LOGO.png
+2. 调整大小为以下尺寸并保存为对应文件名：
+   - 16x16 像素：favicon-16x16.png
+   - 32x32 像素：favicon-32x32.png
+   - 180x180 像素：apple-touch-icon.png
+   - 192x192 像素：android-chrome-192x192.png
+   - 512x512 像素：android-chrome-512x512.png
+   - ICO格式：favicon.ico（可包含多个尺寸）
+
+注意：确保在HTML文件中已经添加了相应的link标签，这些标签已经在 index.html 中配置好了。
